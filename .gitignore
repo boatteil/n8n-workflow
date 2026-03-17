@@ -11,3 +11,8 @@ wheels/
 
 # video files
 n8n_masterclass_2.mp4
+
+.venv/
+__pycache__/
+*.pyc
+.env
