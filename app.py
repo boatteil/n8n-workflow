@@ -45,7 +45,7 @@ if user_message:
         "https://n8n.sarasai.org/webhook/237e4d82-994e-4d76-94f1-28ff7a623dbc",  # replace with your n8n webhook URL
         json={"message": user_message}
     )
-    
+      
     # get the AI response from webhook
     ai_response = response.json()[0]["output"]
     
