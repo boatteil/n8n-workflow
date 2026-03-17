@@ -42,7 +42,7 @@ if user_message:
     
     # send the user message to the n8n webhook
     response = requests.post(
-        "http://localhost:5678/webhook/6be4ae4d-ead7-4cb8-85fe-c2bb3bec1e91",  # replace with your n8n webhook URL
+        "https://n8n.sarasai.org/webhook/237e4d82-994e-4d76-94f1-28ff7a623dbc",  # replace with your n8n webhook URL
         json={"message": user_message}
     )
     
